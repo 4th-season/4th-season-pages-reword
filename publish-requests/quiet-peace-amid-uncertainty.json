@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REWORD-EMOTION-LEAF-142",
+  "slug": "quiet-peace-amid-uncertainty",
+  "parent_map": "life/reword/emotion",
+  "cover": "assets/reword/quiet-peace-amid-uncertainty-cover.webp",
+  "marker": "EM-LEAF-142-QUIET-PEACE-AMID-UNCERTAINTY-20261208",
+  "job_id": "REWORD-EMOTION-LEAF142-QUIET-PEACE-AMID-UNCERTAINTY-CANONICAL-R1-20261208-001"
+}

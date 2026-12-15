@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REWORD-EMOTION-LEAF-140",
+  "slug": "letting-it-out-feels-lighter",
+  "parent_map": "life/reword/emotion",
+  "cover": "assets/reword/letting-it-out-feels-lighter-cover.webp",
+  "marker": "EM-LEAF-140-LETTING-IT-OUT-FEELS-LIGHTER-20261129",
+  "job_id": "REWORD-EMOTION-LEAF140-LETTING-IT-OUT-FEELS-LIGHTER-CANONICAL-R1-20261129-001"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REWORD-EMOTION-LEAF-141",
+  "slug": "release-from-expected-role",
+  "parent_map": "life/reword/emotion",
+  "cover": "assets/reword/release-from-expected-role-cover.webp",
+  "marker": "EM-LEAF-141-RELEASE-FROM-EXPECTED-ROLE-20261129",
+  "job_id": "REWORD-EMOTION-LEAF141-RELEASE-FROM-EXPECTED-ROLE-CANONICAL-R1-20261129-001"
+}
