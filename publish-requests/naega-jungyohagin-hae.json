@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REWORD-RELATION-098",
+  "slug": "naega-jungyohagin-hae",
+  "parent_map": "life/reword",
+  "cover": "assets/reword/naega-jungyohagin-hae-cover.webp",
+  "marker": "REWORD_RELATION_NW002_IMPORTANCE_V1_20261208",
+  "job_id": "REWORD-RELATION-NW002-IMPORTANCE-20261208-001"
+}
