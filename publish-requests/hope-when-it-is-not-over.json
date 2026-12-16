@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REWORD-EMOTION-LEAF-144",
+  "slug": "hope-when-it-is-not-over",
+  "parent_map": "life/reword/emotion",
+  "cover": "assets/reword/hope-when-it-is-not-over-cover.webp",
+  "marker": "EM-LEAF-144-HOPE-WHEN-IT-IS-NOT-OVER-20261216",
+  "job_id": "REWORD-EMOTION-LEAF144-HOPE-WHEN-IT-IS-NOT-OVER-PUBLIC15-20261216-001"
+}
