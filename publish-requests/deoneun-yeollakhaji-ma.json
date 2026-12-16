@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REWORD-RELATION-099",
+  "slug": "deoneun-yeollakhaji-ma",
+  "parent_map": "life/reword",
+  "cover": "assets/reword/deoneun-yeollakhaji-ma-cover.webp",
+  "marker": "REWORD_RELATION_NW029_NO_CONTACT_V1_20261216",
+  "job_id": "REWORD-RELATION-NW029-NO-CONTACT-20261216-001"
+}
